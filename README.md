@@ -1,32 +1,50 @@
-# React + TypeScript + Vite
+# Seva Marketplace (Temp)
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+A hyperlocal home services & skilled labor marketplace. Anyone (plumber, electrician, mistri, doodh wala, cleaner, etc.) can register and set their own price. Customers can browse, filter and book services.
 
-Currently, two official plugins are available:
+## Tech Stack
+- React 18 + TypeScript + Vite
+- Tailwind CSS
+- React Router
+- LocalStorage-based data store (offline demo mode)
+- Firebase config placeholder (connect via env vars)
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## Run locally
+```bash
+npm install
+npm run dev
+```
+App runs at http://localhost:5173
 
-## React Compiler
-
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
-
-## Expanding the Oxlint configuration
-
-If you are developing a production application, we recommend enabling type-aware lint rules by installing `tsrs` and editing `.oxlintrc.json`:
-
-```json
-{
-  "$schema": "./node_modules/oxlint/configuration_schema.json",
-  "plugins": ["react", "typescript", "oxc"],
-  "options": {
-    "typeAware": true
-  },
-  "rules": {
-    "react/rules-of-hooks": "error",
-    "react/only-export-components": ["warn", { "allowConstantExport": true }]
-  }
-}
+## Build
+```bash
+npm run build
+npm run preview
 ```
 
-See the [Oxlint rules documentation](https://oxc.rs/docs/guide/usage/linter/rules) for the full list of rules and categories.
+## Firebase / Google Cloud connection
+Copy `.env.example` to `.env` and fill your Firebase web app config:
+```
+VITE_FIREBASE_API_KEY=
+VITE_FIREBASE_AUTH_DOMAIN=
+VITE_FIREBASE_PROJECT_ID=
+VITE_FIREBASE_STORAGE_BUCKET=
+VITE_FIREBASE_MESSAGING_SENDER_ID=
+VITE_FIREBASE_APP_ID=
+```
+The app runs fully in demo mode if these are empty.
+
+## Deploy to Google AI Build Studio / Firebase
+1. Push this repo to GitHub.
+2. In Google AI Studio (Build) / Firebase Studio, import the GitHub repo.
+3. Set build command: `npm run build`, output dir: `dist`.
+4. Add env vars above for Firebase.
+
+## Features
+- Browse services by category
+- Search by name/skill/location
+- Provider registration with custom price
+- Booking flow
+- Provider dashboard (accept/complete bookings)
+- Customer bookings list
+- Mobile responsive
