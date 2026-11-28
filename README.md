@@ -2,7 +2,9 @@
 
 A hyperlocal home services & skilled labor marketplace. Anyone (plumber, electrician, mistri, doodh wala, cleaner, etc.) can register and set their own price. Customers can browse, filter and book services.
 
-## Tech Stack
+## Live Demo
+- Firebase Hosting: https://seva-marketplace-temp.web.app
+- GitHub: https://github.com/chetanpunia5555-dot/seva-marketplace-temp
 - React 18 + TypeScript + Vite
 - Tailwind CSS
 - React Router
